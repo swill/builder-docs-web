@@ -5,12 +5,12 @@
   
    <html class="no-js"> 
 
-  <head lang="en-us">
+  <head lang="en-US">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,user-scalable=no,initial-scale=1,maximum-scale=1">
     <meta http-equiv="X-UA-Compatible" content="IE=10" />
     <title>Contribute - Docs - Plate &amp; Case Builder</title>
-    <meta name="generator" content="Hugo 0.25.1" />
+    <meta name="generator" content="Hugo 0.171.0">
 
     
     <meta name="description" content="Documentation for builder.swillkb.com">
@@ -172,8 +172,6 @@
           
 
 
-
-
 <li>
   
     
@@ -189,8 +187,6 @@
 
   
 </li>
-
-
 
 <li>
   
@@ -208,8 +204,6 @@
   
 </li>
 
-
-
 <li>
   
     
@@ -225,8 +219,6 @@
 
   
 </li>
-
-
 
 <li>
   
@@ -244,8 +236,6 @@
   
 </li>
 
-
-
 <li>
   
     
@@ -261,8 +251,6 @@
 
   
 </li>
-
-
 
 <li>
   
@@ -320,62 +308,38 @@
 		<div class="wrapper">
 			<h1>Contribute </h1>
 
-			
-
-<p>The content of this website is maintained on Github at <a href="https://github.com/swill/builder-docs">github.com/swill/builder-docs</a>, please feel free to contribute.  We will do our best to keep the content up-to-date with the functionality, but 100% coverage of the features will be a work in progress.</p>
-
+			<p>The content of this website is maintained on Github at <a href="https://github.com/swill/builder-docs">github.com/swill/builder-docs</a>, please feel free to contribute.  We will do our best to keep the content up-to-date with the functionality, but 100% coverage of the features will be a work in progress.</p>
 <h2 id="how-to-contribute">How to Contribute</h2>
-
-<p>To contribute, you will need to fork the Github repository <a href="https://github.com/swill/builder-docs">github.com/swill/builder-docs</a>, and make changes in your own fork.<br />
-<img src="http://builder-docs.swillkb.com/images/contribute/github_fork.png" alt="github_fork" title="Fork on Github" /></p>
-
-<p>Changes can be done by editing the files directly in the Github UI in your fork.<br />
-<img src="http://builder-docs.swillkb.com/images/contribute/github_edit.png" alt="github_edit" title="Edit on Github" /></p>
-
+<p>To contribute, you will need to fork the Github repository <a href="https://github.com/swill/builder-docs">github.com/swill/builder-docs</a>, and make changes in your own fork.<br>
+<img src="http://builder-docs.swillkb.com/images/contribute/github_fork.png" alt="github_fork" title="Fork on Github"></p>
+<p>Changes can be done by editing the files directly in the Github UI in your fork.<br>
+<img src="http://builder-docs.swillkb.com/images/contribute/github_edit.png" alt="github_edit" title="Edit on Github"></p>
 <p>Once finished editing the files, you will need to commit your changes.
-<img src="http://builder-docs.swillkb.com/images/contribute/github_commit.png" alt="github_commit" title="Commit change" /></p>
-
+<img src="http://builder-docs.swillkb.com/images/contribute/github_commit.png" alt="github_commit" title="Commit change"></p>
 <p>Once finished making changes, create a new Pull Request to submit the changes back to <code>swill</code>s repository.</p>
-
 <p>Click the <code>New Pull Request</code> button on the <code>Pull Requests</code> tab.
-<img src="http://builder-docs.swillkb.com/images/contribute/github_create_pr.png" alt="github_create_pr" title="Create Pull Request" /></p>
-
+<img src="http://builder-docs.swillkb.com/images/contribute/github_create_pr.png" alt="github_create_pr" title="Create Pull Request"></p>
 <p>Click the <code>Create Pull Request</code> button to submit the changes to my repository.</p>
-
-<p><img src="http://builder-docs.swillkb.com/images/contribute/github_submit_pr.png" alt="github_submit_pr" title="Submit Pull Request" /></p>
-
+<p><img src="http://builder-docs.swillkb.com/images/contribute/github_submit_pr.png" alt="github_submit_pr" title="Submit Pull Request"></p>
 <p>Once the pull request has been reviewed, it will be approved and the changes will get published to the live site.</p>
-
 <h2 id="content-layout">Content Layout</h2>
-
 <p>Each page has its own Markdown file in the <code>./content/</code> directory.  The name of the file will be used as the URL slug, so please use hyphens (<code>-</code>) if you need a separator.</p>
-
 <p>Each page has some metadata at the top of the Markdown file.  More details can be found in the <a href="https://gohugo.io/content/front-matter/"><code>front matter</code> documentation</a> for Hugo, but the main ones to note are the following:</p>
-
-<pre><code class="language-yaml">---
-title: The Page Title
-weight: 50
----
-</code></pre>
-
-<p>The <code>title</code> will be the title of the page.
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-yaml" data-lang="yaml"><span style="display:flex;"><span>---
+</span></span><span style="display:flex;"><span><span style="color:#f92672">title</span>: <span style="color:#ae81ff">The Page Title</span>
+</span></span><span style="display:flex;"><span><span style="color:#f92672">weight</span>: <span style="color:#ae81ff">50</span>
+</span></span><span style="display:flex;"><span>---
+</span></span></code></pre></div><p>The <code>title</code> will be the title of the page.
 The <code>weight</code> is used to determine the page order.</p>
-
 <p>Review the other pages to better understand what values to use for the <code>weight</code>.</p>
-
 <h2 id="menu-entries">Menu Entries</h2>
-
 <p>The top level menu entries on the left are manually specified in the <code>./config.toml</code> file.  The sub-menu items are automatically created based on the header elements on that page.</p>
-
 <p>You would place something like the following in the menu section of the <code>./config.toml</code> file.</p>
-
-<pre><code class="language-toml">[[menu.main]]
-	name   = &quot;New Top Level Menu&quot;
-	url    = &quot;page-url/&quot;
-	weight = 50
-</code></pre>
-
-<div class="admonition note">
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-toml" data-lang="toml"><span style="display:flex;"><span>[[<span style="color:#a6e22e">menu</span>.<span style="color:#a6e22e">main</span>]]
+</span></span><span style="display:flex;"><span>	<span style="color:#a6e22e">name</span>   = <span style="color:#e6db74">&#34;New Top Level Menu&#34;</span>
+</span></span><span style="display:flex;"><span>	<span style="color:#a6e22e">url</span>    = <span style="color:#e6db74">&#34;page-url/&#34;</span>
+</span></span><span style="display:flex;"><span>	<span style="color:#a6e22e">weight</span> = <span style="color:#ae81ff">50</span>
+</span></span></code></pre></div><div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>The trailing <code>/</code> is required for all links so I have more hosting options.</p>
 </div>
@@ -391,6 +355,38 @@ The <code>weight</code> is used to determine the page order.</p>
 
 			<footer class="footer">
 				
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+    
+    
+  
+
+
 
 <nav class="pagination" aria-label="Footer">
   <div class="previous">
@@ -417,9 +413,6 @@ The <code>weight</code> is used to determine the page order.</p>
   
   </div>
 </nav>
-
-
-
 
 
 			</footer>

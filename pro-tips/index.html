@@ -5,12 +5,12 @@
   
    <html class="no-js"> 
 
-  <head lang="en-us">
+  <head lang="en-US">
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,user-scalable=no,initial-scale=1,maximum-scale=1">
     <meta http-equiv="X-UA-Compatible" content="IE=10" />
     <title>Pro Tips - Docs - Plate &amp; Case Builder</title>
-    <meta name="generator" content="Hugo 0.25.1" />
+    <meta name="generator" content="Hugo 0.171.0">
 
     
     <meta name="description" content="Documentation for builder.swillkb.com">
@@ -172,8 +172,6 @@
           
 
 
-
-
 <li>
   
     
@@ -189,8 +187,6 @@
 
   
 </li>
-
-
 
 <li>
   
@@ -208,8 +204,6 @@
   
 </li>
 
-
-
 <li>
   
     
@@ -225,8 +219,6 @@
 
   
 </li>
-
-
 
 <li>
   
@@ -247,8 +239,6 @@
   
 </li>
 
-
-
 <li>
   
     
@@ -264,8 +254,6 @@
 
   
 </li>
-
-
 
 <li>
   
@@ -320,67 +308,46 @@
 		<div class="wrapper">
 			<h1>Pro Tips </h1>
 
-			
-
-<p>The builder is a tool with a <em>LOT</em> of different options and possibilities.  As a result, there are quite a few different tips and tricks that can/should be documented.  If you know of additional tips which are not documented here, please <a href="http://builder-docs.swillkb.com/contribute/">contribute</a> to the documentation.</p>
-
+			<p>The builder is a tool with a <em>LOT</em> of different options and possibilities.  As a result, there are quite a few different tips and tricks that can/should be documented.  If you know of additional tips which are not documented here, please <a href="http://builder-docs.swillkb.com/contribute/">contribute</a> to the documentation.</p>
 <h2 id="svg-to-stl-conversion">SVG to STL Conversion</h2>
-
 <p>If you want to 3D print a prototype of your design, you will need to convert the 2-dimensional SVG to a 3-dimensional STL file format in order for your 3D printer to be able to work with it.  I have created a video tutorial for how to do this conversion for your convenience.</p>
-
 <div class="admonition note">
 <p class="admonition-title">Note</p>
 <p>In the video I say to extrude the faces before you do the cut.  If you do this, it will take longer to do the cut.  After doing some testing I recommend that you do the cut of the unioned faces before doing the extrude in order to speed up the process.</p>
 </div>
-
-<p><div class="video-wrapper"><iframe width="560" height="315" src="https://www.youtube.com/embed/8CROo67W24M" frameborder="0" allowfullscreen></iframe></div>
+<div class="video-wrapper"><iframe width="560" height="315" src="https://www.youtube.com/embed/8CROo67W24M" frameborder="0" allowfullscreen></iframe></div>
 <style type="text/css">
 .video-wrapper {
-    position: relative;
-    padding-bottom: 56.25%; /* 16:9 */
-    padding-top: 25px;
-    height: 0;
+	position: relative;
+	padding-bottom: 56.25%; /* 16:9 */
+	padding-top: 25px;
+	height: 0;
 }
 .video-wrapper iframe {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
 }
-</style></p>
-
+</style>
 <h2 id="support-multiple-layouts">Support Multiple Layouts</h2>
-
 <p>One of the most common questions I get is &ldquo;How do I support multiple layouts?&rdquo;.  One of the most common examples is something like supporting both a stepped caps lock as well as a regular full touch caps lock in the same layout.  Another example is supporting both a regular right shift (2.75u) as well as a short right shift (1.75u + 1u) on the same layout.</p>
-
-<pre><code class="language-json">[&quot;~\n`&quot;,&quot;!\n1&quot;,&quot;@\n2&quot;,&quot;#\n3&quot;,&quot;$\n4&quot;,&quot;%\n5&quot;,&quot;^\n6&quot;,&quot;&amp;\n7&quot;,&quot;*\n8&quot;,&quot;(\n9&quot;,&quot;)\n0&quot;,&quot;_\n-&quot;,&quot;+\n=&quot;,{w:2},&quot;Backspace&quot;],
-[{w:1.5},&quot;Tab&quot;,&quot;Q&quot;,&quot;W&quot;,&quot;E&quot;,&quot;R&quot;,&quot;T&quot;,&quot;Y&quot;,&quot;U&quot;,&quot;I&quot;,&quot;O&quot;,&quot;P&quot;,&quot;{\n[&quot;,&quot;}\n]&quot;,{w:1.5},&quot;|\n\\&quot;],
-[{w:1.25},&quot;Stepped&quot;,{w:1.75,x:-1.25},&quot;Caps Lock&quot;,&quot;A&quot;,&quot;S&quot;,&quot;D&quot;,&quot;F&quot;,&quot;G&quot;,&quot;H&quot;,&quot;J&quot;,&quot;K&quot;,&quot;L&quot;,&quot;:\n;&quot;,&quot;\&quot;\n'&quot;,{w:2.25},&quot;Enter&quot;],
-[{w:2.25},&quot;Shift&quot;,&quot;Z&quot;,&quot;X&quot;,&quot;C&quot;,&quot;V&quot;,&quot;B&quot;,&quot;N&quot;,&quot;M&quot;,&quot;&lt;\n,&quot;,&quot;&gt;\n.&quot;,&quot;?\n/&quot;,{w:1.75},&quot;ShortShift&quot;,&quot;Fn&quot;,{w:2.75,x:-2.75},&quot;Shift&quot;],
-[{w:1.25},&quot;Ctrl&quot;,{w:1.25},&quot;Win&quot;,{w:1.25},&quot;Alt&quot;,{a:7,w:6.25},&quot;&quot;,{a:4,w:1.25},&quot;Alt&quot;,{w:1.25},&quot;Win&quot;,{w:1.25},&quot;Menu&quot;,{w:1.25},&quot;Ctrl&quot;]
-</code></pre>
-
-<p>Note the following key definitions:</p>
-
-<pre><code>{w:1.25},&quot;Stepped&quot;,{w:1.75,x:-1.25},&quot;Caps Lock&quot;
-{w:1.75},&quot;ShortShift&quot;,&quot;Fn&quot;,{w:2.75,x:-2.75},&quot;Shift&quot;
-</code></pre>
-
-<p>What we are doing here is actually placing two keys in the same space.  So we are defining one key, and then we are defining the next key and are using a negative <code>x</code> value to move it over top the previous key we defined.  The builder is smart enough to know what to do when you do this and it will union all the overlapping parts together to produce the required cutout to support the configuration.</p>
-
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-json" data-lang="json"><span style="display:flex;"><span>[<span style="color:#e6db74">&#34;~\n`&#34;</span>,<span style="color:#e6db74">&#34;!\n1&#34;</span>,<span style="color:#e6db74">&#34;@\n2&#34;</span>,<span style="color:#e6db74">&#34;#\n3&#34;</span>,<span style="color:#e6db74">&#34;$\n4&#34;</span>,<span style="color:#e6db74">&#34;%\n5&#34;</span>,<span style="color:#e6db74">&#34;^\n6&#34;</span>,<span style="color:#e6db74">&#34;&amp;\n7&#34;</span>,<span style="color:#e6db74">&#34;*\n8&#34;</span>,<span style="color:#e6db74">&#34;(\n9&#34;</span>,<span style="color:#e6db74">&#34;)\n0&#34;</span>,<span style="color:#e6db74">&#34;_\n-&#34;</span>,<span style="color:#e6db74">&#34;+\n=&#34;</span>,{<span style="color:#960050;background-color:#1e0010">w:2</span>},<span style="color:#e6db74">&#34;Backspace&#34;</span>]<span style="color:#960050;background-color:#1e0010">,</span>
+</span></span><span style="display:flex;"><span>[{<span style="color:#960050;background-color:#1e0010">w:1.5</span>},<span style="color:#e6db74">&#34;Tab&#34;</span>,<span style="color:#e6db74">&#34;Q&#34;</span>,<span style="color:#e6db74">&#34;W&#34;</span>,<span style="color:#e6db74">&#34;E&#34;</span>,<span style="color:#e6db74">&#34;R&#34;</span>,<span style="color:#e6db74">&#34;T&#34;</span>,<span style="color:#e6db74">&#34;Y&#34;</span>,<span style="color:#e6db74">&#34;U&#34;</span>,<span style="color:#e6db74">&#34;I&#34;</span>,<span style="color:#e6db74">&#34;O&#34;</span>,<span style="color:#e6db74">&#34;P&#34;</span>,<span style="color:#e6db74">&#34;{\n[&#34;</span>,<span style="color:#e6db74">&#34;}\n]&#34;</span>,{<span style="color:#960050;background-color:#1e0010">w:1.5</span>},<span style="color:#e6db74">&#34;|\n\\&#34;</span>]<span style="color:#960050;background-color:#1e0010">,</span>
+</span></span><span style="display:flex;"><span>[{<span style="color:#960050;background-color:#1e0010">w:1.25</span>},<span style="color:#e6db74">&#34;Stepped&#34;</span>,{<span style="color:#960050;background-color:#1e0010">w:1.75,x:-1.25</span>},<span style="color:#e6db74">&#34;Caps Lock&#34;</span>,<span style="color:#e6db74">&#34;A&#34;</span>,<span style="color:#e6db74">&#34;S&#34;</span>,<span style="color:#e6db74">&#34;D&#34;</span>,<span style="color:#e6db74">&#34;F&#34;</span>,<span style="color:#e6db74">&#34;G&#34;</span>,<span style="color:#e6db74">&#34;H&#34;</span>,<span style="color:#e6db74">&#34;J&#34;</span>,<span style="color:#e6db74">&#34;K&#34;</span>,<span style="color:#e6db74">&#34;L&#34;</span>,<span style="color:#e6db74">&#34;:\n;&#34;</span>,<span style="color:#e6db74">&#34;\&#34;\n&#39;&#34;</span>,{<span style="color:#960050;background-color:#1e0010">w:2.25</span>},<span style="color:#e6db74">&#34;Enter&#34;</span>]<span style="color:#960050;background-color:#1e0010">,</span>
+</span></span><span style="display:flex;"><span>[{<span style="color:#960050;background-color:#1e0010">w:2.25</span>},<span style="color:#e6db74">&#34;Shift&#34;</span>,<span style="color:#e6db74">&#34;Z&#34;</span>,<span style="color:#e6db74">&#34;X&#34;</span>,<span style="color:#e6db74">&#34;C&#34;</span>,<span style="color:#e6db74">&#34;V&#34;</span>,<span style="color:#e6db74">&#34;B&#34;</span>,<span style="color:#e6db74">&#34;N&#34;</span>,<span style="color:#e6db74">&#34;M&#34;</span>,<span style="color:#e6db74">&#34;&lt;\n,&#34;</span>,<span style="color:#e6db74">&#34;&gt;\n.&#34;</span>,<span style="color:#e6db74">&#34;?\n/&#34;</span>,{<span style="color:#960050;background-color:#1e0010">w:1.75</span>},<span style="color:#e6db74">&#34;ShortShift&#34;</span>,<span style="color:#e6db74">&#34;Fn&#34;</span>,{<span style="color:#960050;background-color:#1e0010">w:2.75,x:-2.75</span>},<span style="color:#e6db74">&#34;Shift&#34;</span>]<span style="color:#960050;background-color:#1e0010">,</span>
+</span></span><span style="display:flex;"><span>[{<span style="color:#960050;background-color:#1e0010">w:1.25</span>},<span style="color:#e6db74">&#34;Ctrl&#34;</span>,{<span style="color:#960050;background-color:#1e0010">w:1.25</span>},<span style="color:#e6db74">&#34;Win&#34;</span>,{<span style="color:#960050;background-color:#1e0010">w:1.25</span>},<span style="color:#e6db74">&#34;Alt&#34;</span>,{<span style="color:#960050;background-color:#1e0010">a:7,w:6.25</span>},<span style="color:#e6db74">&#34;&#34;</span>,{<span style="color:#960050;background-color:#1e0010">a:4,w:1.25</span>},<span style="color:#e6db74">&#34;Alt&#34;</span>,{<span style="color:#960050;background-color:#1e0010">w:1.25</span>},<span style="color:#e6db74">&#34;Win&#34;</span>,{<span style="color:#960050;background-color:#1e0010">w:1.25</span>},<span style="color:#e6db74">&#34;Menu&#34;</span>,{<span style="color:#960050;background-color:#1e0010">w:1.25</span>},<span style="color:#e6db74">&#34;Ctrl&#34;</span>]
+</span></span></code></pre></div><p>Note the following key definitions:</p>
+<pre tabindex="0"><code>{w:1.25},&#34;Stepped&#34;,{w:1.75,x:-1.25},&#34;Caps Lock&#34;
+{w:1.75},&#34;ShortShift&#34;,&#34;Fn&#34;,{w:2.75,x:-2.75},&#34;Shift&#34;
+</code></pre><p>What we are doing here is actually placing two keys in the same space.  So we are defining one key, and then we are defining the next key and are using a negative <code>x</code> value to move it over top the previous key we defined.  The builder is smart enough to know what to do when you do this and it will union all the overlapping parts together to produce the required cutout to support the configuration.</p>
 <p>Here is what this layout looks like when drawn with the default switch and stabilizer options:</p>
-
-<p><img src="http://builder-docs.swillkb.com/images/pro-tips/multi-layout.png" alt="multi-layouts" title="Multiple Layout Support" /></p>
-
+<p><img src="http://builder-docs.swillkb.com/images/pro-tips/multi-layout.png" alt="multi-layouts" title="Multiple Layout Support"></p>
 <h2 id="save-a-dxf-with-units">Save a DXF with Units</h2>
-
 <p>One of the most common issues people have when working with the files output from the tool is &ldquo;Why is my drawing so big?&rdquo;.  Unfortunately, the DXF library I am working with is relatively old and does not support the <code>DXF 2007</code> file format which includes the Units of Measure.  My tool does everything in Millimeters, but it is not able to specify the units when the file is exported to a DXF.  Since the units are not defined in the file, your CAD program will assume the default units defined in your CAD program.</p>
-
 <p>To solve this problem, you need to open the file in a CAD program that can export the <code>DXF 2007</code> format, specify the units as Millimeters and then save as a <code>DXF 2007</code> file format.  <a href="http://librecad.org/cms/home.html" target="_blank">LibreCAD</a> is a free CAD software which I know supports the <code>DXF 2007</code> file format.</p>
-
 <p>Here is the process in LibreCAD to re-save the exported DXF file to the <code>DXF 2007</code> file format.</p>
-
 <ul>
 <li>Download the DXF version of your CAD.</li>
 <li>Open it in LibreCAD</li>
@@ -402,6 +369,38 @@
 
 			<footer class="footer">
 				
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+
+
+
+
+  
+
+  
+
+  
+
+  
+    
+    
+  
+
+  
+
+  
+
+
 
 <nav class="pagination" aria-label="Footer">
   <div class="previous">
@@ -444,9 +443,6 @@
   
   </div>
 </nav>
-
-
-
 
 
 			</footer>
