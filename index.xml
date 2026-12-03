@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Introduction on Documentation - builder.swillkb.com</title>
-		<link>http://builder-docs.swillkb.com/</link>
+		<link>https://builder-docs.swillkb.com/</link>
 		<description>Recent content in Introduction on Documentation - builder.swillkb.com</description>
 		<generator>Hugo</generator>
 		<language>en-US</language>
@@ -10,41 +10,41 @@
 		
 		
 		
-			<atom:link href="http://builder-docs.swillkb.com/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://builder-docs.swillkb.com/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Units &amp; Dimensions</title>
-				<link>http://builder-docs.swillkb.com/units-dimensions/</link>
+				<link>https://builder-docs.swillkb.com/units-dimensions/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://builder-docs.swillkb.com/units-dimensions/</guid>
-				<description>&lt;h2 id=&#34;builder-units&#34;&gt;Builder Units&lt;/h2&gt;&#xA;&lt;p&gt;All units used by the builder are in Millimeters (&lt;code&gt;mm&lt;/code&gt;).  That includes dimensions, coordinates and output.  Unfortunately, the current library I am using for exporting DXF files does not support specifying the units in the file format.  Because of this, the dimensions are in &lt;code&gt;mm&lt;/code&gt; in the drawing, but no units are exported with the DXF file.  Make sure your CAD program is set to &lt;code&gt;mm&lt;/code&gt; when you open the DXF because it will assume your default units.  If you need a file with units defined for your laser cutter, you will want to open the file in LibreCAD (or some other CAD software), make sure the drawing units are set to &lt;code&gt;mm&lt;/code&gt;, and then save as a &lt;code&gt;DXF 2007&lt;/code&gt; file format.  The &lt;code&gt;DXF 2007&lt;/code&gt; format will save the units as well as the dimension in the resulting DXF file.  &lt;a href=&#34;http://builder-docs.swillkb.com/pro-tips/#save-a-dxf-with-units&#34;&gt;Detailed instructions can be found here&amp;hellip;&lt;/a&gt;&lt;/p&gt;</description>
+				<guid>https://builder-docs.swillkb.com/units-dimensions/</guid>
+				<description>&lt;h2 id=&#34;builder-units&#34;&gt;Builder Units&lt;/h2&gt;&#xA;&lt;p&gt;All units used by the builder are in Millimeters (&lt;code&gt;mm&lt;/code&gt;).  That includes dimensions, coordinates and output.  Unfortunately, the current library I am using for exporting DXF files does not support specifying the units in the file format.  Because of this, the dimensions are in &lt;code&gt;mm&lt;/code&gt; in the drawing, but no units are exported with the DXF file.  Make sure your CAD program is set to &lt;code&gt;mm&lt;/code&gt; when you open the DXF because it will assume your default units.  If you need a file with units defined for your laser cutter, you will want to open the file in LibreCAD (or some other CAD software), make sure the drawing units are set to &lt;code&gt;mm&lt;/code&gt;, and then save as a &lt;code&gt;DXF 2007&lt;/code&gt; file format.  The &lt;code&gt;DXF 2007&lt;/code&gt; format will save the units as well as the dimension in the resulting DXF file.  &lt;a href=&#34;https://builder-docs.swillkb.com/pro-tips/#save-a-dxf-with-units&#34;&gt;Detailed instructions can be found here&amp;hellip;&lt;/a&gt;&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Features</title>
-				<link>http://builder-docs.swillkb.com/features/</link>
+				<link>https://builder-docs.swillkb.com/features/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://builder-docs.swillkb.com/features/</guid>
-				<description>&lt;p&gt;The builder has the following features available when creating keyboard layouts.&lt;/p&gt;&#xA;&lt;h2 id=&#34;plate-layout&#34;&gt;Plate Layout&lt;/h2&gt;&#xA;&lt;p&gt;The keyboard layout is specified by using the &lt;code&gt;Raw data&lt;/code&gt; from the &lt;a href=&#34;http://www.keyboard-layout-editor.com/&#34; target=&#34;_blank&#34;&gt;keyboard-layout-editor.com&lt;/a&gt; (KLE) tool.  The data from KLE defines the layout of the keyboard, or the footprint of the keys.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://builder-docs.swillkb.com/images/features/layout_layout.png&#34; alt=&#34;layout_layout&#34; title=&#34;Keyboard Layout&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Once you have a layout specified, you can modify individual keys by adding or editing the key&amp;rsquo;s details object.  This details object is a set of parameters defined inside curly brackets before the key. For example, &lt;em&gt;Tab&lt;/em&gt; is defined as &lt;code&gt;{w:1.5},&amp;quot;Tab&amp;quot;&lt;/code&gt;.&lt;/p&gt;</description>
+				<guid>https://builder-docs.swillkb.com/features/</guid>
+				<description>&lt;p&gt;The builder has the following features available when creating keyboard layouts.&lt;/p&gt;&#xA;&lt;h2 id=&#34;plate-layout&#34;&gt;Plate Layout&lt;/h2&gt;&#xA;&lt;p&gt;The keyboard layout is specified by using the &lt;code&gt;Raw data&lt;/code&gt; from the &lt;a href=&#34;http://www.keyboard-layout-editor.com/&#34; target=&#34;_blank&#34;&gt;keyboard-layout-editor.com&lt;/a&gt; (KLE) tool.  The data from KLE defines the layout of the keyboard, or the footprint of the keys.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://builder-docs.swillkb.com/images/features/layout_layout.png&#34; alt=&#34;layout_layout&#34; title=&#34;Keyboard Layout&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Once you have a layout specified, you can modify individual keys by adding or editing the key&amp;rsquo;s details object.  This details object is a set of parameters defined inside curly brackets before the key. For example, &lt;em&gt;Tab&lt;/em&gt; is defined as &lt;code&gt;{w:1.5},&amp;quot;Tab&amp;quot;&lt;/code&gt;.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Pro Tips</title>
-				<link>http://builder-docs.swillkb.com/pro-tips/</link>
+				<link>https://builder-docs.swillkb.com/pro-tips/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://builder-docs.swillkb.com/pro-tips/</guid>
-				<description>&lt;p&gt;The builder is a tool with a &lt;em&gt;LOT&lt;/em&gt; of different options and possibilities.  As a result, there are quite a few different tips and tricks that can/should be documented.  If you know of additional tips which are not documented here, please &lt;a href=&#34;http://builder-docs.swillkb.com/contribute/&#34;&gt;contribute&lt;/a&gt; to the documentation.&lt;/p&gt;&#xA;&lt;h2 id=&#34;svg-to-stl-conversion&#34;&gt;SVG to STL Conversion&lt;/h2&gt;&#xA;&lt;p&gt;If you want to 3D print a prototype of your design, you will need to convert the 2-dimensional SVG to a 3-dimensional STL file format in order for your 3D printer to be able to work with it.  I have created a video tutorial for how to do this conversion for your convenience.&lt;/p&gt;</description>
+				<guid>https://builder-docs.swillkb.com/pro-tips/</guid>
+				<description>&lt;p&gt;The builder is a tool with a &lt;em&gt;LOT&lt;/em&gt; of different options and possibilities.  As a result, there are quite a few different tips and tricks that can/should be documented.  If you know of additional tips which are not documented here, please &lt;a href=&#34;https://builder-docs.swillkb.com/contribute/&#34;&gt;contribute&lt;/a&gt; to the documentation.&lt;/p&gt;&#xA;&lt;h2 id=&#34;svg-to-stl-conversion&#34;&gt;SVG to STL Conversion&lt;/h2&gt;&#xA;&lt;p&gt;If you want to 3D print a prototype of your design, you will need to convert the 2-dimensional SVG to a 3-dimensional STL file format in order for your 3D printer to be able to work with it.  I have created a video tutorial for how to do this conversion for your convenience.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Need Help?</title>
-				<link>http://builder-docs.swillkb.com/need-help/</link>
+				<link>https://builder-docs.swillkb.com/need-help/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://builder-docs.swillkb.com/need-help/</guid>
+				<guid>https://builder-docs.swillkb.com/need-help/</guid>
 				<description>&lt;p&gt;We try to give a pretty complete overview of the tool and its functionality on this site, but I am sure we have not covered all of your questions.&lt;/p&gt;&#xA;&lt;p&gt;If you have questions or you would like to come and join the conversation around this tool, come say &lt;em&gt;Hello&lt;/em&gt; in our &lt;a href=&#34;https://geekhack.org/index.php?topic=65189.0&#34; target=&#34;_blank&#34;&gt;GeekHack thread&lt;/a&gt;.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Contribute</title>
-				<link>http://builder-docs.swillkb.com/contribute/</link>
+				<link>https://builder-docs.swillkb.com/contribute/</link>
 				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-				<guid>http://builder-docs.swillkb.com/contribute/</guid>
-				<description>&lt;p&gt;The content of this website is maintained on Github at &lt;a href=&#34;https://github.com/swill/builder-docs&#34;&gt;github.com/swill/builder-docs&lt;/a&gt;, please feel free to contribute.  We will do our best to keep the content up-to-date with the functionality, but 100% coverage of the features will be a work in progress.&lt;/p&gt;&#xA;&lt;h2 id=&#34;how-to-contribute&#34;&gt;How to Contribute&lt;/h2&gt;&#xA;&lt;p&gt;To contribute, you will need to fork the Github repository &lt;a href=&#34;https://github.com/swill/builder-docs&#34;&gt;github.com/swill/builder-docs&lt;/a&gt;, and make changes in your own fork.&lt;br&gt;&#xA;&lt;img src=&#34;http://builder-docs.swillkb.com/images/contribute/github_fork.png&#34; alt=&#34;github_fork&#34; title=&#34;Fork on Github&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Changes can be done by editing the files directly in the Github UI in your fork.&lt;br&gt;&#xA;&lt;img src=&#34;http://builder-docs.swillkb.com/images/contribute/github_edit.png&#34; alt=&#34;github_edit&#34; title=&#34;Edit on Github&#34;&gt;&lt;/p&gt;</description>
+				<guid>https://builder-docs.swillkb.com/contribute/</guid>
+				<description>&lt;p&gt;The content of this website is maintained on Github at &lt;a href=&#34;https://github.com/swill/builder-docs&#34;&gt;github.com/swill/builder-docs&lt;/a&gt;, please feel free to contribute.  We will do our best to keep the content up-to-date with the functionality, but 100% coverage of the features will be a work in progress.&lt;/p&gt;&#xA;&lt;h2 id=&#34;how-to-contribute&#34;&gt;How to Contribute&lt;/h2&gt;&#xA;&lt;p&gt;To contribute, you will need to fork the Github repository &lt;a href=&#34;https://github.com/swill/builder-docs&#34;&gt;github.com/swill/builder-docs&lt;/a&gt;, and make changes in your own fork.&lt;br&gt;&#xA;&lt;img src=&#34;https://builder-docs.swillkb.com/images/contribute/github_fork.png&#34; alt=&#34;github_fork&#34; title=&#34;Fork on Github&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Changes can be done by editing the files directly in the Github UI in your fork.&lt;br&gt;&#xA;&lt;img src=&#34;https://builder-docs.swillkb.com/images/contribute/github_edit.png&#34; alt=&#34;github_edit&#34; title=&#34;Edit on Github&#34;&gt;&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>
